@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="j1LwCn8zRhTKsfh2gmOS" name="Hauptprogramm">
-        <mxGraphModel dx="1198" dy="471" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="3461" dy="2570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -163,7 +163,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="1Ow-ylzvKcr-nEI9SMju" name="labyrinth_zeichnen">
-        <mxGraphModel dx="1615" dy="404" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="2268" dy="1285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="5wGTtkNIKCn4CXK6-tXC-0"/>
                 <mxCell id="5wGTtkNIKCn4CXK6-tXC-1" parent="5wGTtkNIKCn4CXK6-tXC-0"/>
@@ -358,7 +358,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="SMnvbdCGCFTYbYZTPCQo" name="spieler_zeichnen">
-        <mxGraphModel dx="918" dy="485" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="936" dy="848" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="qLgCf5W380IkMfT-8XPX-0"/>
                 <mxCell id="qLgCf5W380IkMfT-8XPX-1" parent="qLgCf5W380IkMfT-8XPX-0"/>
@@ -381,7 +381,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="3wk7-qTqoO4U2ckzMkxt" name="Grafikausgabe">
-        <mxGraphModel dx="1093" dy="577" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="936" dy="848" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="vhZxj38HzHbZishrvVbs-0"/>
                 <mxCell id="vhZxj38HzHbZishrvVbs-1" parent="vhZxj38HzHbZishrvVbs-0"/>
@@ -422,7 +422,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="MtfHTo1Wbh0wGglirqvr" name="Spielerbewegung">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1730" dy="1285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="mTmq0zWdofCcfPN1XScM-0"/>
                 <mxCell id="mTmq0zWdofCcfPN1XScM-1" parent="mTmq0zWdofCcfPN1XScM-0"/>
@@ -632,7 +632,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="WkU7dFp3dScjrj7AOID_" name="ist_frei()">
-        <mxGraphModel dx="1198" dy="471" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1142" dy="848" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="odLif7f9zPSA5NLkt_3H-0"/>
                 <mxCell id="odLif7f9zPSA5NLkt_3H-1" parent="odLif7f9zPSA5NLkt_3H-0"/>
@@ -686,7 +686,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="usi3j-lKNVMbiRR2A-BZ" name="Neustart">
-        <mxGraphModel dx="531" dy="280" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1142" dy="848" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="gP7TFPPISZe2gaL7NBC7-0"/>
                 <mxCell id="gP7TFPPISZe2gaL7NBC7-1" parent="gP7TFPPISZe2gaL7NBC7-0"/>
