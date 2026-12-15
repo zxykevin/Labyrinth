@@ -2,7 +2,6 @@ import pygame as py
 import time
 import labyrinth
 import zeichnen
-import labyrinth_zeichnen
 import spieler_bewegen
 import neustart
 
@@ -17,7 +16,7 @@ def main():
             if event.type == py.QUIT:
                 running = False
 
-        labyrinth_zeichnen.labyrinth_zeichnen(bildschirm)
+        zeichnen.zeichnen(bildschirm)
         py.display.flip()
 
 main()

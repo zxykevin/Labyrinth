@@ -3,9 +3,10 @@ import labyrinth
 
 def labyrinth_zeichnen(bildschirm):
     karte = labyrinth.labyrinth
-    for y in range(len(karte)):
-        for x in range (len(karte[y])):
-            wert =karte[y][x]
+    pixel_size=labyrinth.pixel_size
+
+    for y, zeile in enumerate(karte):
+        for x, wert in enumerate(zeile):
             if wert == 0:
                 farbe = (255,255,255)
             elif wert == 1:
@@ -14,5 +15,7 @@ def labyrinth_zeichnen(bildschirm):
                 farbe = (0,0,255)
             else:
                 farbe = (0,255,0)
-            py.draw.rect(bildschirm,(farbe),(x * 30, y *30, 30, 30))
+
+            rect = py.Rect(x*pixel_size,y*pixel_size,pixel_size,pixel_size)
+            py.draw.rect(bildschirm,farbe,rect)
     
