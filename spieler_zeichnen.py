@@ -1,8 +1,13 @@
 import pygame as py
+import labyrinth
+import spieler
 
 def spieler_zeichnen(bildschirm):
-    image2 = py.image.load("mario.jpg").convert_alpha()
-    image2 = py.transform.scale(image2, (40, 60))
-    x2 = (300 - image2.get_width()) // 2
-    y2 = (200 - image2.get_height()) // 2
-    bildschirm.blit(image2, (x2,y2))
+    pixel_size = labyrinth.pixel_size
+    image2 = py.image.load("player.png").convert_alpha()
+    image2 = py.transform.scale(image2, (pixel_size, pixel_size))
+
+    x = spieler.spieler_x * pixel_size
+    y = spieler.spieler_y * pixel_size
+    
+    bildschirm.blit(image2, (x,y))

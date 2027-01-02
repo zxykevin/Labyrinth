@@ -1,5 +1,6 @@
 # 0 = Weg, 1 = Wand, 2 = Startpunkt, 3 = Zielpunkt
 pixel_size =30
+
 labyrinth = [
     [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
     [1, 1, 0, 0, 2, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1],
@@ -34,3 +35,13 @@ labyrinth = [
     [1, 0, 0, 1, 3, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1],
     [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
 ]
+
+karte = labyrinth
+for y, zeile in enumerate(karte):
+    for x, wert in enumerate(zeile):
+        if wert == 2:
+            start_x=x
+            start_y=y
+        elif wert == 3:
+            ziel_x=x
+            ziel_y=y
